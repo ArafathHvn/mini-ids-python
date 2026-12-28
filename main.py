@@ -5,6 +5,7 @@ from alerter import alerter
 
 def surveiller_logs():
     with open("logs_test.txt", encoding="utf-8-sig") as f:
+        f.seek(0, 2)
         while True:
             ligne = f.readline()
             if not ligne:
