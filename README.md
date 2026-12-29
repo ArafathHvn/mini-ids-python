@@ -12,7 +12,12 @@ Projet d'apprentissage : détection d'intrusions simulées.
 2. Dans un second terminal : python simulateur.py
 
 ## Limites
-Utilise de faux logs, ne bloque rien, ne remplace ni l'antivirus ni le pare-feu.
+main.py utilise de faux logs. L'outil ne bloque rien et ne remplace ni l'antivirus ni le pare-feu.
+
+## Surveillance Windows
+Dans PowerShell en administrateur : python windows_monitor.py
+Détecte plus de 5 échecs de connexion en une minute (événement 4625).
+L'audit des échecs de connexion doit être activé.
 
 ## Ce que j'ai appris
 Python, expressions régulières, sockets, Git.
